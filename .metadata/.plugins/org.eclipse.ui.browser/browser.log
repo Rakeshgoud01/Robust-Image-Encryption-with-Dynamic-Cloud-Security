@@ -1,0 +1,57 @@
+
+Mar 02, 2026 12:27:05.01 NEW SESSION
+Mar 02, 2026 12:27:05.01 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 02, 2026 12:27:08.512 [24252:9284:0302/122708.512:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 12:27:35.153 [24252:9284:0302/122735.153:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 12:28:19.367 [24252:9284:0302/122819.367:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 12:29:57.514 [24252:9284:0302/122957.514:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 12:33:09.988 [24252:9284:0302/123309.549:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 12:34:35.993 [24252:9284:0302/123435.993:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Mar 02, 2026 12:34:40.970 [24252:21220:0302/123440.970:ERROR:components\device_event_log\device_event_log_impl.cc:202] [12:34:40.963] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 02, 2026 12:34:41.14 [24252:9284:0302/123441.014:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -106
+Mar 02, 2026 12:35:29.427 [24252:9284:0302/123529.426:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Mar 02, 2026 12:36:59.569 [24252:9284:0302/123659.567:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -100
+Mar 02, 2026 12:37:23.33 [24252:9284:0302/123723.032:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -100
+Mar 02, 2026 12:37:55.705 [24252:9284:0302/123755.705:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -100
+Mar 02, 2026 12:38:17.425 [24252:9284:0302/123817.423:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -100
+Mar 02, 2026 12:39:33.132 [24252:9284:0302/123932.147:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Mar 02, 2026 12:40:19.916 [24252:21220:0302/124019.915:ERROR:components\webapps\browser\web_contents\web_app_url_loader.cc:180] Error loading https://mail.google.com/chat/download?usp=chrome_preinstall_update page took too long to load.
+Mar 02, 2026 12:40:44.677 [24252:9284:0302/124044.676:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Mar 02, 2026 12:41:44.575 [24252:9284:0302/124144.575:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Mar 02, 2026 12:45:52.38 [24252:9284:0302/124552.038:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Mar 02, 2026 12:45:58.770 [24252:9284:0302/124558.769:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Mar 02, 2026 12:55:21.249 [24252:9284:0302/125521.249:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Mar 02, 2026 12:58:02.725 [24252:9284:0302/125802.723:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Mar 02, 2026 13:00:23.468 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 02, 2026 13:00:27.660 [12068:22628:0302/130027.658:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 13:00:56.148 [12068:22628:0302/130056.148:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 13:01:47.849 [12068:22628:0302/130147.847:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 13:03:54.657 [12068:22628:0302/130354.657:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 02, 2026 13:08:07.290 [12068:22628:0302/130807.288:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 02, 2026 13:20:31.200 NEW SESSION
+Mar 02, 2026 13:20:31.200 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 02, 2026 13:20:37.465 [13904:1440:0302/132037.465:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 04, 2026 20:52:58.118 NEW SESSION
+Mar 04, 2026 20:52:58.118 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 04, 2026 20:53:01.97 [25484:17412:0304/205301.095:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 04, 2026 20:53:21.612 [25484:17412:0304/205321.612:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 04, 2026 20:54:08.217 [25484:17412:0304/205408.217:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 04, 2026 20:54:51.29 [25484:23276:0304/205451.026:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:54:51.026] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 04, 2026 20:55:45.20 [25484:17412:0304/205545.018:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+
+Apr 13, 2026 10:57:00.670 NEW SESSION
+Apr 13, 2026 10:57:00.670 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 13, 2026 10:57:03.860 [15444:4408:0413/105703.859:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Apr 13, 2026 10:57:26.258 [15444:4408:0413/105726.257:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Apr 13, 2026 10:58:25.553 [15444:4408:0413/105825.551:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Apr 13, 2026 10:59:56.197 [15444:4408:0413/105956.197:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Apr 13, 2026 11:02:45.40 [15444:4408:0413/110245.040:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+Jun 27, 2026 17:59:19.691 NEW SESSION
+Jun 27, 2026 17:59:19.695 Created TensorFlow Lite XNNPACK delegate for CPU.
+Jun 27, 2026 17:59:23.09 [15364:22844:0627/175923.004:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Jun 27, 2026 17:59:46.788 [15364:22844:0627/175946.788:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Jun 27, 2026 18:00:33.152 [15364:22844:0627/180033.152:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Jun 27, 2026 18:02:32.57 [15364:22844:0627/180232.056:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
